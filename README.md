@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grievance Intelligence AI — Prototype
 
 A local, synthetic-data prototype for grievance intake, bilingual text normalization, repeat-complaint similarity screening, root-cause grouping, human-approved recommendations, intervention tracking, and audit logging.
@@ -66,3 +67,6 @@ Required columns: `subject,description,category,department,language`. Optional c
 
 ## Project status
 See `docs/TEST-REPORT.md` for the tests included and the distinction between tests executed and tests not yet executed. No production-readiness claim is made.
+=======
+# Grievance-Intelligence-AI-Version0.2
+>>>>>>> be555d957d026b8c5362a974291cc394551efc7f
